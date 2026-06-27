@@ -1,0 +1,28 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+
+# Logs / temp
+*.log
+err.txt
+/tmp/
+
+# Node (only if tooling is added later)
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# Packaged extension artifacts
+*.zip
+*.crx
+*.pem
+/dist/
+/build/
+
+# Local Claude settings
+.claude/settings.local.json

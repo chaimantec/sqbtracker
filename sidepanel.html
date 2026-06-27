@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>SAT QB Tracker</title>
+    <link rel="stylesheet" href="src/sidepanel.css" />
+  </head>
+  <body>
+    <header class="header">
+      <h1>SAT QB Tracker</h1>
+      <p class="subtitle">First-try accuracy by skill</p>
+    </header>
+
+    <section class="summary" id="summary"><!-- filled by JS --></section>
+
+    <section class="block">
+      <h2 class="block-title">By skill <span class="hint">(weakest first · tap to expand)</span></h2>
+      <div id="skills" class="rows"></div>
+    </section>
+
+    <section class="block">
+      <h2 class="block-title">Overall by difficulty</h2>
+      <div id="difficulty" class="rows"></div>
+    </section>
+
+    <div id="empty" class="empty hidden">
+      <p>No questions tracked yet.</p>
+      <p class="muted">
+        Open a question on
+        <a href="https://satquestionbank.org" target="_blank" rel="noreferrer">satquestionbank.org</a>
+        and submit an answer — it'll show up here.
+      </p>
+    </div>
+
+    <footer class="footer">
+      <button id="export" class="btn">Export</button>
+      <button id="import" class="btn">Import</button>
+      <button id="reset" class="btn btn-danger">Reset</button>
+      <input id="importFile" type="file" accept="application/json,.json" hidden />
+    </footer>
+    <p id="status" class="status" aria-live="polite"></p>
+
+    <script src="src/storage.js"></script>
+    <script src="src/sidepanel.js"></script>
+  </body>
+</html>
